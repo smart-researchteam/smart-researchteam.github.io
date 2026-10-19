@@ -35,9 +35,12 @@ social:
 - icon: linkedin
   icon_pack: fab
   link: https://www.linkedin.com/in/cecile-marcon-54501a1a2/
+- icon: github
+  icon_pack: fab
+  link: https://github.com/cecilemarcon
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
-email: "Eric.Lubat@irit.fr"
+# email: "cecile.marcon@irit.fr"
 
 # Highlight the author in author lists? (true/false)
 highlight_name: true
