@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Registration pending
+role: Research Engineer
 
 # Short bio (displayed in user profile at end of posts)
 bio: Ph.D. thesis on "Security Requirements"
@@ -45,8 +45,8 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Ph.D. Students
+- Former Ph.D. Students
 
-tags: ["current", "phd", "indus"]
+tags: ["past", "phd", "indus"]
 
 ---
