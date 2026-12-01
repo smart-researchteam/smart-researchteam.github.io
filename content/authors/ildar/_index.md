@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Research Engineer
+role: 2026 - Research Engineer
 
 # Short bio (displayed in user profile at end of posts)
 bio: Ph.D. thesis on "Security Requirements"
