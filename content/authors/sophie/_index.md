@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Associate Professor of Software Engineering
+role: Professor of Software Engineering
 
 # Organizations/Affiliations
 organizations:
